@@ -5,3 +5,6 @@ Write a program that calculates the area of a triangle, prompting the user for s
 
 #### Challenge 2 - Integer Summation
 Write a program that takes two integers as input, adds them, and displays the sum.
+
+#### Challenge 3 - Data Type Sizes
+Write a program that displays the maximum sizes of basic data types — int, float, double, and char.

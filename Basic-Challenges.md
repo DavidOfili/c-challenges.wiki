@@ -8,3 +8,6 @@ Write a program that takes two integers as input, adds them, and displays the su
 
 #### Challenge 3 - Data Type Sizes
 Write a program that displays the maximum sizes of basic data types — int, float, double, and char.
+
+#### Challenge 4 - Area of a Circle
+Write a program that calculates the area of a circle, prompting the user for the radius.

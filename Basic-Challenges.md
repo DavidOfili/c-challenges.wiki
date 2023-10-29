@@ -1,3 +1,5 @@
+See code / solution to the challenges in the basic directory (https://github.com/DavidOfili/c-challenges)
+
 #### Challenge 1 - Area of a Triangle
 Write a program that calculates the area of a triangle, prompting the user for side lengths.
 

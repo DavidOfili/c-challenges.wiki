@@ -1,1 +1,1 @@
-Welcome to the advanced challenges page
+See code / solution to the challenges in the "advanced" directory (https://github.com/DavidOfili/c-challenges)
